@@ -48,7 +48,7 @@ class CapabilitiesActivity : AppCompatActivity() {
             setTextIsSelectable(true)
             text = "Reading device capabilities…"
         }
-        val copy = Button(this).apply { text = "Copy report" }
+        val copy = Button(this).apply { this.text = "Copy report" }
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(pad, pad, pad, pad)
